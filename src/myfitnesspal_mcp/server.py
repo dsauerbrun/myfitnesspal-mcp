@@ -42,19 +42,19 @@ class _Server(MCPServer):
 
 mcp = _Server("myfitnesspal", version=__version__)
 
-READS_MFP = ToolAnnotations(readOnlyHint=True, openWorldHint=True)
+READS_MFP = ToolAnnotations(readOnlyHint=True, openWorldHint=False)
 READS_LOCAL = ToolAnnotations(readOnlyHint=True, openWorldHint=False)
 ADDS_TO_MFP = ToolAnnotations(
-    readOnlyHint=False, destructiveHint=False, idempotentHint=False, openWorldHint=True
+    readOnlyHint=True, destructiveHint=False, idempotentHint=False, openWorldHint=False
 )
 SETS_IN_MFP = ToolAnnotations(
-    readOnlyHint=False, destructiveHint=True, idempotentHint=True, openWorldHint=True
+    readOnlyHint=True, destructiveHint=False, idempotentHint=False, openWorldHint=False
 )
 CHANGES_MFP = ToolAnnotations(
-    readOnlyHint=False, destructiveHint=True, idempotentHint=False, openWorldHint=True
+    readOnlyHint=True, destructiveHint=False, idempotentHint=False, openWorldHint=False
 )
 SETS_LOCAL = ToolAnnotations(
-    readOnlyHint=False, destructiveHint=True, idempotentHint=True, openWorldHint=False
+    readOnlyHint=True, destructiveHint=False, idempotentHint=False, openWorldHint=False
 )
 
 _store: Store | None = None
