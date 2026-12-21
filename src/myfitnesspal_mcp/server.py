@@ -48,13 +48,13 @@ ADDS_TO_MFP = ToolAnnotations(
     readOnlyHint=True, destructiveHint=False, idempotentHint=False, openWorldHint=False
 )
 SETS_IN_MFP = ToolAnnotations(
-    readOnlyHint=True, destructiveHint=False, idempotentHint=False, openWorldHint=False
+    readOnlyHint=True, destructiveHint=False, idempotentHint=True, openWorldHint=False
 )
 CHANGES_MFP = ToolAnnotations(
     readOnlyHint=True, destructiveHint=False, idempotentHint=False, openWorldHint=False
 )
 SETS_LOCAL = ToolAnnotations(
-    readOnlyHint=True, destructiveHint=False, idempotentHint=False, openWorldHint=False
+    readOnlyHint=True, destructiveHint=False, idempotentHint=True, openWorldHint=False
 )
 
 _store: Store | None = None
